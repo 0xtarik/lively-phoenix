@@ -1,4 +1,4 @@
 # lively-phoenix
 
-Development progress: step 8 of 9.
+Development progress: step 9 of 9.
 Language: rust.
